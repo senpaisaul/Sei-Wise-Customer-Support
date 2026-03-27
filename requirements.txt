@@ -1,0 +1,12 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+twilio==9.3.2
+openai>=1.54.0          # langchain-openai 0.2.9 requires >=1.54.0
+langchain==0.3.7
+langchain-core==0.3.29      # pinned: satisfies langchain + langchain-openai, Python 3.11 compat
+langchain-openai==0.2.9
+elevenlabs==1.9.0
+python-dotenv==1.0.1
+httpx==0.27.2
+websockets==13.1
+# audioop-lts only needed on Python 3.13+ — Python 3.11 has audioop built-in
